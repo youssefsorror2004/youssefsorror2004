@@ -22,11 +22,11 @@
 <br/>
 
 <div align="center">
-  <img src="./projects.svg" width="100%" alt="Latest GitHub Projects" />
+  <img src="./architecture.svg" width="100%" alt="Engineering Architecture" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./architecture.svg" width="100%" alt="Engineering Architecture" />
+  <img src="./projects.svg" width="100%" alt="Latest GitHub Projects" />
 </div>
