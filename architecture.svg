@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#070a12" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#60a5fa" />
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#fb7185" />
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#e11d48" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="subtleGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.4" />
+    </pattern>
+  </defs>
+
+  <rect width="900" height="340" rx="14" fill="#050810" />
+
+  <g transform="translate(0, 0)">
+    <rect x="1" y="1" width="538" height="162" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="1" y="1" width="538" height="162" rx="12" fill="url(#subtleGrid)" />
+    <text x="24" y="30" fill="#60a5fa" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.8">AI &amp; PREDICTIVE MODELING</text>
+    <text x="516" y="30" fill="#475569" font-family="monospace" font-size="10" text-anchor="end">CORE DOMAIN</text>
+
+    <text x="24" y="60" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">Intelligent Systems &amp; Machine Learning</text>
+    <text x="24" y="82" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">Developing end-to-end ML pipelines, tabular classification models,</text>
+    <text x="24" y="99" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="12.5">and AI-assisted decision platforms.</text>
+
+    <g transform="translate(24, 120)" font-family="monospace" font-size="10.5">
+      <rect x="0" y="0" width="84" height="24" rx="5" fill="#0f172a" stroke="#1e3a8a" />
+      <text x="42" y="16" fill="#93c5fd" text-anchor="middle">PYTHON</text>
+
+      <rect x="94" y="0" width="96" height="24" rx="5" fill="#0f172a" stroke="#1e3a8a" />
+      <text x="142" y="16" fill="#93c5fd" text-anchor="middle">XGBOOST</text>
+
+      <rect x="200" y="0" width="110" height="24" rx="5" fill="#0f172a" stroke="#1e3a8a" />
+      <text x="255" y="16" fill="#93c5fd" text-anchor="middle">SCIKIT-LEARN</text>
+
+      <rect x="320" y="0" width="102" height="24" rx="5" fill="#0f172a" stroke="#1e3a8a" />
+      <text x="371" y="16" fill="#93c5fd" text-anchor="middle">STREAMLIT</text>
+    </g>
+  </g>
+
+  <g transform="translate(554, 0)">
+    <rect x="1" y="1" width="344" height="162" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <text x="22" y="30" fill="#fb7185" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.8">ENTERPRISE BI</text>
+    <circle cx="320" cy="26" r="3.5" fill="#e11d48">
+      <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+
+    <text x="22" y="58" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700">Executive Analytics</text>
+    <text x="22" y="77" fill="#94a3b8" font-family="monospace" font-size="11">Power BI · SQL · MySQL · DAX</text>
+
+    <path d="M 22 142 L 62 128 L 102 134 L 146 108 L 190 116 L 240 94 L 282 102 L 322 82 L 322 146 L 22 146 Z" fill="url(#sparkFill)" />
+    <path d="M 22 142 L 62 128 L 102 134 L 146 108 L 190 116 L 240 94 L 282 102 L 322 82" fill="none" stroke="url(#redGrad)" stroke-width="2" />
+    <circle r="3.5" fill="#f8fafc" stroke="#e11d48" stroke-width="1.8">
+      <animateMotion dur="4s" repeatCount="indefinite" path="M 22 142 L 62 128 L 102 134 L 146 108 L 190 116 L 240 94 L 282 102 L 322 82" />
+    </circle>
+  </g>
+
+  <g transform="translate(0, 178)">
+    <rect x="1" y="1" width="344" height="160" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <text x="22" y="30" fill="#60a5fa" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.8">SOFTWARE ARCHITECTURE</text>
+
+    <g font-family="monospace" font-size="11.5" fill="#cbd5e1">
+      <text x="22" y="62"><tspan fill="#e11d48">class</tspan> <tspan fill="#60a5fa">Engineer</tspan>:</text>
+      <text x="36" y="84" fill="#94a3b8">patterns = [<tspan fill="#f8fafc">"MVC"</tspan>, <tspan fill="#f8fafc">"Factory"</tspan>]</text>
+      <text x="36" y="106" fill="#94a3b8">langs    = [<tspan fill="#f8fafc">"Python"</tspan>, <tspan fill="#f8fafc">"C++"</tspan>, <tspan fill="#f8fafc">"Java"</tspan>]</text>
+      <text x="36" y="128" fill="#94a3b8">env      = [<tspan fill="#f8fafc">"Linux"</tspan>, <tspan fill="#f8fafc">"Docker"</tspan>]</text>
+    </g>
+  </g>
+
+  <g transform="translate(360, 178)">
+    <rect x="1" y="1" width="538" height="160" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <text x="24" y="30" fill="#94a3b8" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.8">ENGINEERING FOCUS MATRIX</text>
+    <text x="516" y="30" fill="#60a5fa" font-family="monospace" font-size="10.5" text-anchor="end">SUT // AI UNDERGRAD</text>
+
+    <g transform="translate(24, 52)" font-family="monospace" font-size="11">
+      <text x="0" y="10" fill="#e2e8f0">Machine Learning &amp; Data Science</text>
+      <text x="490" y="10" fill="#60a5fa" text-anchor="end">92%</text>
+      <rect x="0" y="18" width="490" height="6" rx="3" fill="#1e293b" />
+      <rect x="0" y="18" width="450" height="6" rx="3" fill="url(#blueGrad)" />
+
+      <text x="0" y="48" fill="#e2e8f0">Data Analytics &amp; Enterprise BI</text>
+      <text x="490" y="48" fill="#60a5fa" text-anchor="end">88%</text>
+      <rect x="0" y="56" width="490" height="6" rx="3" fill="#1e293b" />
+      <rect x="0" y="56" width="430" height="6" rx="3" fill="url(#blueGrad)" />
+
+      <text x="0" y="86" fill="#e2e8f0">Software Engineering &amp; Automation</text>
+      <text x="490" y="86" fill="#fb7185" text-anchor="end">85%</text>
+      <rect x="0" y="94" width="490" height="6" rx="3" fill="#1e293b" />
+      <rect x="0" y="94" width="415" height="6" rx="3" fill="url(#redGrad)" />
+    </g>
+  </g>
+</svg>
