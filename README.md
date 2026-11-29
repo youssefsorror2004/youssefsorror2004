@@ -18,6 +18,12 @@
 <br/>
 
 <div align="center">
+  <img src="./experience.svg" width="100%" alt="Experience & Credentials" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="./architecture.svg" width="100%" alt="Engineering Architecture" />
 </div>
 
