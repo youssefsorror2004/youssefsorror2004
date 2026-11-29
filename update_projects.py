@@ -31,6 +31,7 @@ def truncate(text, length):
 
 def build_svg(repos):
     positions = [(24, 54), (462, 54), (24, 178), (462, 178)]
+    height = 186 if len(repos) <= 2 else 310
     cards_svg = []
 
     for idx, repo in enumerate(repos):
@@ -60,7 +61,7 @@ def build_svg(repos):
   </g>"""
         cards_svg.append(card)
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="100%">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {height}" width="100%">
   <defs>
     <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#070a12"/>
@@ -71,8 +72,8 @@ def build_svg(repos):
     </pattern>
   </defs>
 
-  <rect x="1" y="1" width="898" height="308" rx="12" fill="url(#projBg)" stroke="#1e293b" stroke-width="1.5"/>
-  <rect x="1" y="1" width="898" height="308" rx="12" fill="url(#projGrid)"/>
+  <rect x="1" y="1" width="898" height="{height - 2}" rx="12" fill="url(#projBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="{height - 2}" rx="12" fill="url(#projGrid)"/>
 
   <text x="24" y="34" fill="#60a5fa" font-family="monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8">LATEST GITHUB REPOSITORIES // AUTO-SYNCED</text>
   <circle cx="808" cy="30" r="3.5" fill="#e11d48">
