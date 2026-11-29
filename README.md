@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Profile Banner" />
   <br/><br/>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://www.linkedin.com/in/youssef-alsorror/">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-1e293b?style=for-the-badge&logo=linkedin&logoColor=60a5fa&labelColor=0f172a" />
   </a>
   <a href="mailto:youssefsorror2004@gmail.com">
@@ -29,13 +29,9 @@
 
 <br/>
 
-### Selected Engineering Work
-
-| Project | Domain | Architecture & Stack |
-| :--- | :--- | :--- |
-| **Enterprise Analytics Suite** | Business Intelligence | 5-domain executive dashboard (Sales, HR, Supply Chain, Market, Product) built with **Power BI & DAX**. |
-| **NEXORA UniGuide** | AI & Software Systems | AI-powered academic advising and student progress platform built with **Python, MySQL & MVC**. |
-| **OpenText Extended ECM** | Enterprise Automation | Custom approval workflows, metadata categories, and Smart View landing pages. |
+<div align="center">
+  <img src="./projects.svg" width="100%" alt="Latest GitHub Projects" />
+</div>
 
 <br/>
 
