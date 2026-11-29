@@ -30,3 +30,20 @@
 <div align="center">
   <img src="./projects.svg" width="100%" alt="Latest GitHub Projects" />
 </div>
+
+<br/>
+
+---
+
+<br/>
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=youssefsorror2004&show_icons=true&bg_color=0b1120&title_color=60a5fa&icon_color=e11d48&text_color=cbd5e1&border_color=1e293b&hide_border=false" />&nbsp;
+  <img height="165em" src="https://streak-stats.demolab.com?user=youssefsorror2004&background=0b1120&border=1e293b&ring=e11d48&fire=e11d48&currStreakNum=f8fafc&sideNums=f8fafc&currStreakLabel=60a5fa&sideLabels=60a5fa&dates=94a3b8" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./snake.svg" width="100%" alt="GitHub Contribution Snake" />
+</div>
