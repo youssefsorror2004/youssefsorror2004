@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 310" width="100%">
+  <defs>
+    <linearGradient id="projBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+    <pattern id="projGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.7" fill="#334155" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="308" rx="12" fill="url(#projBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="1" y="1" width="898" height="308" rx="12" fill="url(#projGrid)"/>
+
+  <text x="24" y="34" fill="#60a5fa" font-family="monospace" font-size="11.5" font-weight="bold" letter-spacing="1.8">LATEST GITHUB REPOSITORIES // AUTO-SYNCED</text>
+  <circle cx="808" cy="30" r="3.5" fill="#e11d48">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="876" y="34" fill="#94a3b8" font-family="monospace" font-size="10.5" text-anchor="end" letter-spacing="1.2">LIVE API</text>
+
+  <g transform="translate(24, 54)">
+    <rect width="414" height="110" rx="10" fill="#0f172a" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3" height="24" rx="1.5" fill="#3b82f6"/>
+    <text x="18" y="30" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">ALSorror-Company-Details</text>
+    <text x="396" y="29" fill="#60a5fa" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="end">CODE</text>
+    <text x="18" y="54" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">An end-to-end, 5-page interactive Power BI</text>
+    <text x="18" y="71" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">dashboard designed for executive-level decision</text>
+    <text x="18" y="96" fill="#64748b" font-family="monospace" font-size="10">STARS 0  ·  FORKS 0</text>
+    <text x="396" y="96" fill="#64748b" font-family="monospace" font-size="10" text-anchor="end">UPDATED 2026-09-19</text>
+  </g>
+  <g transform="translate(462, 54)">
+    <rect width="414" height="110" rx="10" fill="#0f172a" fill-opacity="0.82" stroke="#1e293b" stroke-width="1.2"/>
+    <rect x="0" y="16" width="3" height="24" rx="1.5" fill="#e11d48"/>
+    <text x="18" y="30" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="700">School-Management-System-…</text>
+    <text x="396" y="29" fill="#fb7185" font-family="monospace" font-size="10.5" font-weight="bold" text-anchor="end">PYTHON</text>
+    <text x="18" y="54" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">School Management System V1.0 is a modular Python</text>
+    <text x="18" y="71" fill="#94a3b8" font-family="system-ui, -apple-system, sans-serif" font-size="11.5">Tkinter &amp; MySQL desktop app built with OOP &amp; MVC</text>
+    <text x="18" y="96" fill="#64748b" font-family="monospace" font-size="10">STARS 0  ·  FORKS 0</text>
+    <text x="396" y="96" fill="#64748b" font-family="monospace" font-size="10" text-anchor="end">UPDATED 2026-08-03</text>
+  </g>
+</svg>
